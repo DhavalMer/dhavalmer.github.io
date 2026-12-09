@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0C1324" />
+      <stop offset="100%" stop-color="#111936" />
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="120" y1="160" x2="760" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="55%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg-grad)" />
+  <circle cx="960" cy="140" r="240" fill="#2563EB" fill-opacity="0.14" />
+  <circle cx="240" cy="520" r="220" fill="#7C3AED" fill-opacity="0.12" />
+  <rect x="76" y="76" width="1048" height="478" rx="28" fill="#0F172A" fill-opacity="0.65" stroke="#334155" stroke-opacity="0.6" />
+  <text x="130" y="165" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="4">QUALITY ENGINEERING · RELEASE MANAGEMENT · SCRUM</text>
+  <text x="130" y="268" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="76" font-weight="700">Dhavalkumar Mer</text>
+  <text x="130" y="340" fill="url(#accent-grad)" font-family="system-ui, sans-serif" font-size="38" font-weight="600">AI-Assisted QA Engineer &amp; Product Delivery Lead</text>
+  <text x="130" y="425" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="26">5+ Years IT · US Healthcare SaaS · ~20 Team Members · CI 47m → &lt;20m</text>
+  <rect x="130" y="468" width="230" height="44" rx="22" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.4" />
+  <circle cx="158" cy="490" r="6" fill="#34D399" />
+  <text x="176" y="497" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Open to Opportunities</text>
+</svg>

@@ -1,0 +1,154 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --surface: 248 250 252;
+    --surface-soft: 241 245 249;
+    --surface-card: 255 255 255;
+    --ink: 15 23 42;
+    --ink-muted: 71 85 105;
+    --accent-blue: 37 99 235;
+    --accent-cyan: 8 145 178;
+    --accent-purple: 124 58 237;
+    --border-subtle: rgba(15, 23, 42, 0.1);
+    --grid-line: rgba(15, 23, 42, 0.045);
+  }
+
+  html.dark {
+    --surface: 7 11 20;
+    --surface-soft: 12 18 33;
+    --surface-card: 16 24 44;
+    --ink: 241 245 249;
+    --ink-muted: 148 163 184;
+    --accent-blue: 96 165 250;
+    --accent-cyan: 34 211 238;
+    --accent-purple: 167 139 250;
+    --border-subtle: rgba(148, 163, 184, 0.15);
+    --grid-line: rgba(148, 163, 184, 0.045);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: rgb(var(--surface));
+    color: rgb(var(--ink));
+    font-family: 'DM Sans', system-ui, sans-serif;
+    line-height: 1.65;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+
+  ::selection {
+    background: rgba(34, 211, 238, 0.25);
+    color: rgb(var(--ink));
+  }
+}
+
+/* Architectural precision grid background */
+.precision-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.gradient-text {
+  background: linear-gradient(110deg, rgb(var(--accent-blue)), rgb(var(--accent-cyan)) 52%, rgb(var(--accent-purple)));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+html.dark .glass-panel {
+  background: rgba(15, 23, 42, 0.72);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 12px 32px -18px rgba(15, 23, 42, 0.14);
+}
+
+html.dark .glass-card {
+  background: linear-gradient(155deg, rgba(20, 30, 54, 0.82), rgba(11, 16, 30, 0.9));
+  box-shadow: 0 22px 48px -24px rgba(2, 6, 23, 0.65);
+}
+
+/* Subtle ambient gradient motion */
+@keyframes auroraShift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -14px, 0) scale(1.04);
+  }
+}
+
+.ambient-orb {
+  animation: auroraShift 14s ease-in-out infinite;
+}
+
+/* Custom scrollbar for code/JSON viewers */
+.thin-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+
+/* Print styles for Resume Modal */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-resume,
+  #printable-resume * {
+    visibility: visible;
+  }
+  #printable-resume {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    padding: 24px !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
