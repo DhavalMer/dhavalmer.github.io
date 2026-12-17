@@ -53,7 +53,7 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme, onOpenResu
           <span>{PROFILE.shortLogo}</span>
           <span className="text-accent-cyan">.</span>
           <span className="hidden sm:inline-block ml-2 text-[11px] font-mono font-medium uppercase tracking-widest text-ink-muted border border-slate-300/60 dark:border-slate-700/80 px-2 py-0.5 rounded-full">
-            QA · Release · Scrum
+            QA · PM · Scrum
           </span>
         </a>
 

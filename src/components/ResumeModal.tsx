@@ -96,15 +96,15 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ open, onClose }) => {
 
               <div>
                 <h4 className="font-mono text-xs uppercase tracking-wider text-accent-cyan font-semibold mb-2">
-                  Verified Achievements
+                  Verified Highlights
                 </h4>
                 <ul className="space-y-1 text-ink-muted">
-                  <li>• Coordinated approximately 20 team members across engineering, UI/UX, and QA.</li>
-                  <li>• Promoted from QA Engineer to Scrum Master and Release Manager within six months.</li>
-                  <li>• Worked directly with a U.S.-based healthcare SaaS client &amp; CEO on priorities and billing quality.</li>
-                  <li>• Developed an AI-assisted Layered/Hybrid POM automation suite (Java, Selenium, TestNG, Maven, Jenkins, GitHub Actions).</li>
+                  <li>• 5+ years delivering HIPAA-compliant Healthcare SaaS, telehealth, and multi-client web/mobile platforms.</li>
+                  <li>• Lead multi-project execution, Scrum ceremonies, UAT sign-offs, and Tier-2/3 production escalation triage.</li>
+                  <li>• Coordinated ~20 cross-functional engineering, UI/UX, and QA team members across sprints.</li>
+                  <li>• Architected an AI-assisted Layered/Hybrid POM suite (Java, Selenium, TestNG, Maven, Jenkins, GitHub Actions).</li>
                   <li>• Implemented parallel automation execution, cutting CI runtime from 47 minutes to under 20 minutes.</li>
-                  <li>• Managed HIPAA &amp; RBAC validation, JIRA/Asana workflows, UAT sign-off, and production release readiness.</li>
+                  <li>• Collaborated directly with U.S. stakeholders and CEO on Clinical, Billing, and RBAC release readiness.</li>
                 </ul>
               </div>
 
@@ -142,7 +142,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ open, onClose }) => {
 
               <div>
                 <h4 className="font-mono text-xs uppercase tracking-wider text-accent-cyan font-semibold mb-2">
-                  Education &amp; Certifications
+                  Education, Certifications &amp; Languages
                 </h4>
                 <ul className="space-y-1 text-xs text-ink-muted">
                   {PROFILE.educationAndCertifications.map((item) => (
@@ -150,6 +150,9 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ open, onClose }) => {
                       <strong className="text-ink">{item.title}</strong> — {item.institution}
                     </li>
                   ))}
+                  <li>
+                    <strong className="text-ink">Languages:</strong> {PROFILE.languages}
+                  </li>
                 </ul>
               </div>
             </div>

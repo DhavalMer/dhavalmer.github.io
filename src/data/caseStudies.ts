@@ -35,17 +35,17 @@ export const CASE_STUDIES: CaseStudy[] = [
     number: '01',
     title: 'Healthcare SaaS Quality Engineering',
     category: 'Quality & Testing',
-    tagline: 'End-to-end validation across clinical and operational SaaS workflows.',
-    impactPill: 'US Healthcare SaaS · E2E QA',
+    tagline: 'End-to-end validation across clinical, billing, and HIPAA-governed SaaS workflows.',
+    impactPill: 'US Healthcare SaaS · HIPAA & E2E',
     overview:
-      'Owned functional, exploratory, and regression validation for a US-based healthcare SaaS platform where workflow accuracy, multi-role permissions, and release reliability directly impact daily customer operations.',
+      'Owned risk-based functional, exploratory, UAT, and regression validation for a HIPAA-governed U.S. Healthcare SaaS platform where Clinical and Billing workflow accuracy, RBAC isolation, and release reliability directly impact daily customer operations.',
     businessChallenge:
-      'Healthcare SaaS workflows involve complex user roles, multi-step forms, and interconnected data states. Frequent product updates risked introducing subtle regressions across critical customer journeys.',
+      'Healthcare SaaS workflows involve complex multi-role permissions (RBAC), Clinical and Billing data transitions, and strict HIPAA privacy expectations. Frequent updates risked subtle regressions across critical customer journeys.',
     responsibilities: [
-      'Reviewed product requirements and customer requests directly with the CEO and engineering team.',
-      'Designed structured functional, regression, and end-to-end test scenarios.',
-      'Executed exploratory testing around complex user flows and edge cases prior to release.',
-      'Documented clear, reproducible defect reports in JIRA and verified fixes end-to-end.',
+      'Reviewed product requirements, acceptance criteria, and customer requests directly with U.S. stakeholders and leadership.',
+      'Designed structured risk-based, functional, regression, UAT, and end-to-end test suites.',
+      'Managed Tier-2/3 production escalations—reproducing live issues, driving RCA, and converting findings into regression coverage.',
+      'Documented clear defect reports in JIRA and verified fixes across Staging, Pre-Prod, and Production.',
     ],
     approach: [
       'Mapped critical customer journeys into prioritized smoke and regression suites.',
@@ -64,8 +64,40 @@ export const CASE_STUDIES: CaseStudy[] = [
     ],
   },
   {
-    id: 'hybrid-pom-framework',
+    id: 'multi-project-delivery',
     number: '02',
+    title: 'Multi-Project Delivery & Scope Governance',
+    category: 'Delivery & Leadership',
+    tagline: 'Coordinating concurrent client projects, shifting priorities, and release readiness.',
+    impactPill: 'Project Manager · Multi-Project',
+    overview:
+      'Managed multiple software development projects simultaneously at Stacklance Infotech LLP—serving as the primary operational bridge between external clients and internal engineering and QA teams.',
+    businessChallenge:
+      'Running parallel client projects introduces competing deadlines, evolving scope requests, cross-team dependencies, and delivery risks that can easily derail schedules or compromise release quality without proactive governance.',
+    responsibilities: [
+      'Coordinated project timelines, sprint priorities, and cross-functional deliverables across multiple concurrent projects.',
+      'Acted as the primary point of contact between clients and internal engineering teams to clarify business requirements and changing scope.',
+      'Proactively tracked delivery risks, inter-team dependencies, and blockers while facilitating requirement reviews and status updates.',
+      'Partnered closely with development and QA teams to validate product quality and release readiness prior to client delivery.',
+    ],
+    approach: [
+      'Translated evolving client expectations into clearly scoped, prioritized, and actionable tasks for engineering and QA.',
+      'Maintained transparent sprint progress visibility and structured review cadences so stakeholders saw risks early.',
+      'Aligned QA validation gates directly with project milestones rather than treating testing as an afterthought.',
+    ],
+    technologies: ['Project Management', 'Agile & Scrum', 'Jira', 'Asana', 'Stakeholder Alignment', 'Risk Governance'],
+    verifiedOutcomes: [
+      'Maintained clear client transparency and alignment across multiple concurrent delivery streams.',
+      'Improved predictability of handoffs between requirement clarification, engineering execution, QA validation, and release readiness.',
+    ],
+    lessonsLearned: [
+      'Managing changing scope starts with surfacing timeline and quality trade-offs early rather than absorbing silent risk.',
+      'A QA background makes a Project Manager much stronger at spotting edge-case gaps and realistic release readiness.',
+    ],
+  },
+  {
+    id: 'hybrid-pom-framework',
+    number: '03',
     title: 'Hybrid POM Automation Framework',
     category: 'Automation & CI/CD',
     tagline: 'AI-assisted Selenium, Java, TestNG, and Maven framework for maintainable regression.',
@@ -97,7 +129,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   },
   {
     id: 'stripe-payment-testing',
-    number: '03',
+    number: '04',
     title: 'Stripe Payment & Subscription Testing',
     category: 'Security & Payments',
     tagline: 'Validating billing flows, subscription state transitions, and webhook integrity.',
@@ -128,7 +160,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   },
   {
     id: 'api-security-org-auth',
-    number: '04',
+    number: '05',
     title: 'API Security & Organization-Level Authorization',
     category: 'Security & Payments',
     tagline: 'Testing tenant isolation, role boundaries, and cross-organization access controls.',
@@ -159,7 +191,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   },
   {
     id: 'production-release-management',
-    number: '05',
+    number: '06',
     title: 'Production Release Management',
     category: 'Delivery & Leadership',
     tagline: 'Structured go/no-go validation, smoke verification, and deployment coordination.',
@@ -190,7 +222,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   },
   {
     id: 'cicd-parallel-execution',
-    number: '06',
+    number: '07',
     title: 'CI/CD & Parallel Automation Execution',
     category: 'Automation & CI/CD',
     tagline: 'Cutting CI automation runtime from 47 minutes to under 20 minutes.',
@@ -221,7 +253,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   },
   {
     id: 'jira-product-delivery',
-    number: '07',
+    number: '08',
     title: 'JIRA Management & Product Delivery',
     category: 'Delivery & Leadership',
     tagline: 'Coordinating ~20 team members and aligning CEO priorities with sprint execution.',

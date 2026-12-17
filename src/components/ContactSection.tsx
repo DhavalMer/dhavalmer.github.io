@@ -27,7 +27,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
           eyebrow="08 / Contact & Availability"
           title="Let's build reliable"
           highlight="releases together."
-          subtitle="Available for full-time roles and contract engagements in Quality Engineering, Release Management, Scrum Leadership, and AI-Assisted QA."
+          subtitle="Available for full-time roles and contract engagements in Quality Engineering, Project Management, Release Management, Scrum Leadership, and AI-Assisted QA."
           align="center"
         />
 

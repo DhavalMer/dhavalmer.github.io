@@ -210,14 +210,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenResume }) => {
 
                   <div className="space-y-1 min-w-0">
                     <h2 className="font-display text-lg font-bold text-ink">
-                      Quality &amp; Release Lead
+                      QA, PM &amp; Release Lead
                     </h2>
                     <p className="text-xs text-ink-muted leading-snug">
-                      Bridging QA rigor, Scrum alignment &amp; reliable SaaS releases.
+                      Bridging QA rigor, multi-project delivery &amp; reliable SaaS releases.
                     </p>
                     <div className="inline-flex items-center gap-1.5 text-[11px] font-medium text-emerald-600 dark:text-emerald-400 pt-0.5">
                       <CheckCircle2 className="w-3.5 h-3.5" />
-                      Promoted in 6 mos · ~20 Team Scale
+                      Clinical &amp; Billing · ~20 Team Scale
                     </div>
                   </div>
                 </div>

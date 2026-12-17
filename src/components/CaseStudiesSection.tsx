@@ -127,7 +127,7 @@ export const CaseStudiesSection: React.FC = () => {
             >
               {showAll
                 ? 'Show Top 4 Featured Case Studies'
-                : 'Show All 7 Case Studies (+ Release Mgmt, CI/CD 47m → <20m, JIRA Delivery)'}
+                : 'Show All 8 Case Studies (+ API Security, Release Mgmt, CI/CD 47m → <20m, JIRA Delivery)'}
             </button>
           </div>
         )}
